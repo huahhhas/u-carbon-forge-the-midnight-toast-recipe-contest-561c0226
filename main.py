@@ -17,6 +17,7 @@ ENTRY = (
 
 
 def main() -> None:
+    # The grader runs with /output; local runs can point OUTPUT_DIR elsewhere.
     output_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(output_dir, exist_ok=True)
     path = os.path.join(output_dir, "entry.txt")
